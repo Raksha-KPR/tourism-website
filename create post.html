@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create Post — Namma Kudla</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">Namma Kudla</a>
+      <nav>
+        <a href="/blog.html">Blog</a>
+        <a href="/guides.html">Guides</a>
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>Create New Post</h2>
+      <div class="form">
+        <input id="np-title" placeholder="Title" />
+        <input id="np-author" placeholder="Author" />
+        <input id="np-category" placeholder="Category" />
+        <input id="np-destination" placeholder="Destination" />
+        <input id="np-image" placeholder="Image URL or paste data:image/..." />
+        <textarea id="np-excerpt" placeholder="Short excerpt"></textarea>
+        <textarea id="np-content" placeholder="HTML content"></textarea>
+        <div style="display:flex;gap:8px"><button class="btn" id="publish-btn">Publish</button><a class="btn secondary" href="/blog.html">Cancel</a></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Namma Kudla</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

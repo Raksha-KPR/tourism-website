@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Namma Kudla — Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/index.html">Namma Kudla</a>
+      <nav>
+        <a href="/index.html">Home</a>
+        <a href="/guides.html">Guides</a>
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/login.html" id="auth-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="toolbar">
+        <input id="search" placeholder="Search posts..." />
+        <select id="filter">
+          <option>All</option>
+          <option>Beaches</option>
+          <option>Food</option>
+          <option>Culture</option>
+        </select>
+        <a class="btn" id="new-post-btn" href="/create_post.html">+ New Post</a>
+      </div>
+
+      <div id="posts-list" class="list">
+        
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Namma Kudla</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
